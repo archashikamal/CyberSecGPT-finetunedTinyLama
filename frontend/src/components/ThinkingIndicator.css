@@ -1,0 +1,78 @@
+.thinking-row {
+  margin-bottom: 20px;
+}
+
+.thinking-avatar {
+  animation: cyberPulse 1.5s infinite ease-in-out;
+}
+
+.thinking-status {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--accent-cyan);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+}
+
+.spin-icon {
+  animation: spin 3s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.thinking-bubble {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 220px;
+  position: relative;
+  overflow: hidden;
+  background: var(--assistant-bubble-bg);
+}
+
+.dots-container {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--accent-cyan);
+  display: inline-block;
+  animation: typingDots 1.4s infinite ease-in-out both;
+}
+
+.dot-1 {
+  animation-delay: -0.32s;
+}
+
+.dot-2 {
+  animation-delay: -0.16s;
+}
+
+.dot-3 {
+  animation-delay: 0s;
+}
+
+.thinking-text {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.scan-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent 0%, var(--accent-cyan) 50%, transparent 100%);
+  animation: scanLine 2s linear infinite;
+}

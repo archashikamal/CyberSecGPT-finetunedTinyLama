@@ -1,0 +1,94 @@
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  max-width: 100%;
+  margin: 0;
+  position: relative;
+  background-color: var(--bg-primary);
+}
+
+.chat-viewport {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px 32px;
+  display: flex;
+  flex-direction: column;
+  scroll-behavior: smooth;
+  width: 100%;
+}
+
+.welcome-banner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin: auto;
+  max-width: 580px;
+  padding: 30px 20px;
+  animation: fadeIn 0.4s ease-out;
+}
+
+.welcome-shield {
+  position: relative;
+  font-size: 3.2rem;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.welcome-glow {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  background: radial-gradient(circle, rgba(0, 242, 254, 0.4) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: cyberPulse 3s infinite;
+}
+
+.welcome-banner h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+  font-family: var(--font-sans);
+}
+
+.welcome-banner p {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.welcome-banner strong {
+  color: var(--accent-cyan);
+  font-family: var(--font-mono);
+}
+
+.messages-history {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .chat-viewport {
+    padding: 14px;
+  }
+  .welcome-banner {
+    padding: 20px 10px;
+  }
+  .welcome-banner h2 {
+    font-size: 1.25rem;
+  }
+  .welcome-banner p {
+    font-size: 0.85rem;
+  }
+}
